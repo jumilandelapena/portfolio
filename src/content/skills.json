@@ -103,7 +103,7 @@
       },
       {
         "name": "Git and merge-request hygiene",
-        "note": "Small, evidence-backed merge requests: 440 merged across two repositories in a year.",
+        "note": "Small, evidence-backed merge requests: 525 merged across two repositories in a year.",
         "experience": ["qa-automation-engineer", "software-engineer"]
       }
     ]

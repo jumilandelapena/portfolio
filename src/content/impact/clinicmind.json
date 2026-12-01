@@ -1,27 +1,27 @@
 {
   "title": "Work impact at ClinicMind",
   "intro": "What I have shipped as a Software Engineer and QA Automation Engineer on ClinicMind's electronic health record (EHR) platform.",
-  "asOf": "2026-11-04",
+  "asOf": "2026-12-01",
   "source": "GitLab contributions at ClinicMind",
-  "period": "October 2025 to 4 November 2026",
+  "period": "October 2025 to 30 November 2026",
   "stats": [
     {
-      "value": 440,
+      "value": 525,
       "label": "merge requests merged",
-      "detail": "256 in the EHR platform, 184 in the test suite"
+      "detail": "339 in the EHR platform, 186 in the test suite"
     },
     {
-      "value": 717,
+      "value": 800,
       "label": "commits on main",
-      "detail": "98 merge requests landed in October 2026 alone"
+      "detail": "98 merge requests landed in October 2026 and 91 in November"
     },
     {
-      "value": 203,
+      "value": 235,
       "label": "issues reported",
-      "detail": "180 already resolved by the team"
+      "detail": "203 already resolved by the team"
     },
     {
-      "value": 399,
+      "value": 542,
       "label": "assigned tickets closed",
       "detail": "bug fixes, QA verification and features"
     }
@@ -38,7 +38,7 @@
         },
         {
           "lead": "Knowledge Checks for staff training.",
-          "text": "Managers, manager groups, weekly and overdue summaries delivered as tasks, a question review queue, and learning paths that assign their knowledge-check steps."
+          "text": "Managers, manager groups with a chosen manager and People search across internal staff, weekly and overdue summaries delivered as tasks, a question bank with sorting and status filters, a question review queue, and learning paths that assign their knowledge-check steps."
         },
         {
           "lead": "Practice Settings and configuration.",
@@ -46,15 +46,15 @@
         },
         {
           "lead": "Patient-facing flows.",
-          "text": "Email-code sign-in and paperwork steps for public appointment booking, CareConnect portal draft preservation and message threading, telehealth fixes, and portal access-link error messages."
+          "text": "Email-code sign-in and paperwork steps for public appointment booking, online booking that offers a time only when one lane is free for the whole visit, CareConnect portal draft preservation and message threading, telehealth fixes, and portal access-link error messages."
         },
         {
           "lead": "Security and data integrity.",
-          "text": "Owner emails after lock-outs, passkey and cookie scoping on dev hosts, PHI audit logging for dashboards and AI Scribe, and fixes for cross-practice chart and mailbox leaks."
+          "text": "Owner emails after lock-outs, two-factor sign-in that lets users with both methods pick a code or an email link, passkey and cookie scoping on dev hosts, PHI audit logging for dashboards and AI Scribe, and fixes for cross-practice chart and mailbox leaks."
         },
         {
           "lead": "Reliability.",
-          "text": "Server-sent-event routes that no longer hang the pod on a throw, a reload page instead of a blank app on failed startup, deferred migrations that finish every step, and a run of timezone and daylight-saving corrections."
+          "text": "Server-sent-event routes that no longer hang the pod on a throw, a reload page instead of a blank app on failed startup, deferred migrations that finish every step and resume after a job-server restart, and a run of timezone and daylight-saving corrections."
         },
         {
           "lead": "Care plans and scheduling.",
