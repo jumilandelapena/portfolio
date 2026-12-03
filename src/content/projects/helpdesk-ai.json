@@ -1,0 +1,33 @@
+{
+  "title": "Helpdesk AI (ten AI features added to django-helpdesk)",
+  "repo": "jumilandelapena/helpdesk-ai",
+  "url": "https://github.com/jumilandelapena/helpdesk-ai",
+  "links": [
+    {
+      "label": "Demo video",
+      "url": "https://youtu.be/ClJ00a5f-14"
+    },
+    {
+      "label": "Code",
+      "url": "https://github.com/jumilandelapena/helpdesk-ai"
+    },
+    {
+      "label": "Pull requests on the fork",
+      "url": "https://github.com/jumilandelapena/django-helpdesk/pulls"
+    }
+  ],
+  "tagline": "AI added to existing software: ten Claude features on top of the open-source django-helpdesk ticket system, with nothing in the original workflow changed and every feature behind a switch.",
+  "problem": "Support teams drown in tickets that are filed in the wrong queue, carry no sense of urgency, and ask questions the knowledge base already answers. Bolting AI onto a mature app is the hard part: it must not break ticket creation, must not need a key to run, and must disappear cleanly when turned off.",
+  "built": "One new Django package inside a fork of django-helpdesk 2.6, delivered as six stacked pull requests. A single structured call to the Claude API (the official anthropic SDK with JSON-schema output, prompt caching and server-side fallbacks) gives each new ticket a suggested queue and priority, sentiment and urgency badges, and tags. On the ticket page an agent can summarise the thread, draft a reply, see similar tickets by local embeddings, and translate any follow-up. The public form answers from the knowledge base while the customer types. A pure-Python SLA risk score feeds a dashboard widget, and plain-English questions become a validated report spec run through the ORM, never raw SQL. A deterministic mock backend answers when no key is set.",
+  "highlights": [
+    "Every feature is a setting; turn one off and every AI element on the page is gone, the original app untouched",
+    "A failing model call never blocks a ticket: errors are logged and the ticket is created anyway",
+    "Natural-language reports return a filter, group and metric spec that is validated before it runs, so the model never writes SQL",
+    "A 3-minute demo video walks through all ten features on the demo data"
+  ],
+  "stack": ["Python", "Django", "Claude API", "anthropic SDK", "JavaScript", "Bootstrap", "SQLite"],
+  "testing": "117 AI tests across 10 modules run against the mock backend, so no key is needed; the full project suite of 842 tests stays green and ruff is clean. The tests assert behaviour (flags, caching, permissions, validation), not model output.",
+  "areas": ["ai", "web", "api"],
+  "featured": true,
+  "order": 0
+}
