@@ -25,5 +25,5 @@
   "testing": "71 unit tests and 13 eval cases run without a key through a mock provider, and the repository reviews its own pull requests with the Action.",
   "areas": ["ai", "testing"],
   "featured": true,
-  "order": 5
+  "order": 6
 }
