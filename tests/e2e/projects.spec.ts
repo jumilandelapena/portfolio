@@ -1,14 +1,32 @@
 import { expect, test } from '../fixtures/test';
 
 test.describe('projects', () => {
-  test('PH Payroll and the AI office lead the featured grid, followed by the anomaly sentinel and the autofix agent', async ({
+  test('PH Payroll and Helpdesk AI lead the featured grid, followed by the AI office and the anomaly sentinel', async ({
     home,
   }) => {
     const cards = home.projects.locator('[data-filter-items] article');
     await expect(cards.nth(0)).toHaveAttribute('id', 'project-ph-payroll');
-    await expect(cards.nth(1)).toHaveAttribute('id', 'project-ai-office');
-    await expect(cards.nth(2)).toHaveAttribute('id', 'project-anomaly-sentinel');
-    await expect(cards.nth(3)).toHaveAttribute('id', 'project-autofix-agent');
+    await expect(cards.nth(1)).toHaveAttribute('id', 'project-helpdesk-ai');
+    await expect(cards.nth(2)).toHaveAttribute('id', 'project-ai-office');
+    await expect(cards.nth(3)).toHaveAttribute('id', 'project-anomaly-sentinel');
+  });
+
+  test('the Helpdesk AI card links the demo video on YouTube, the code and the pull requests', async ({ home }) => {
+    const card = home.project('helpdesk-ai');
+    await expect(card.getByRole('link', { name: 'Demo video', exact: true })).toHaveAttribute(
+      'href',
+      'https://youtu.be/ClJ00a5f-14',
+    );
+    await expect(card.getByRole('link', { name: 'Code', exact: true })).toHaveAttribute(
+      'href',
+      'https://github.com/jumilandelapena/helpdesk-ai',
+    );
+    await expect(card.getByRole('link', { name: 'Pull requests on the fork' })).toHaveAttribute(
+      'href',
+      /jumilandelapena\/django-helpdesk\/pulls$/,
+    );
+    await expect(home.projectMeta('helpdesk-ai')).toContainText('jumilandelapena/helpdesk-ai');
+    await expect(card).toContainText('117 AI tests');
   });
 
   test('the PH Payroll card is marked "Private repository", with a plain-text title and a demo video link instead of code', async ({
