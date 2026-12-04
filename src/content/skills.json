@@ -29,7 +29,7 @@
       },
       {
         "name": "Exploratory testing and defect reports",
-        "note": "203 reproducible issues filed on the platform and its test suite, from data integrity to narrative rendering.",
+        "note": "235 issues filed on the platform and its test suite, from data integrity to narrative rendering.",
         "experience": ["qa-automation-engineer", "software-engineer"]
       },
       {
@@ -103,7 +103,7 @@
       },
       {
         "name": "Git and merge-request hygiene",
-        "note": "Small, evidence-backed merge requests: 440 merged across two repositories in a year.",
+        "note": "Small, evidence-backed merge requests: 525 merged across two repositories in a year.",
         "experience": ["qa-automation-engineer", "software-engineer"]
       }
     ]

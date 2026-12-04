@@ -8,7 +8,7 @@ export const BASE = '/portfolio';
 
 export const SITE_TITLE = 'Jumilan L. Dela Peña';
 export const SITE_DESCRIPTION =
-  'Software Engineer at ClinicMind with deep test-automation expertise: Playwright and TypeScript, Angular and Node.js, and 440 merged merge requests on a US healthcare EHR platform. Licensed Electronics Engineer in the Philippines.';
+  'Software Engineer at ClinicMind with deep test-automation expertise: Playwright and TypeScript, Angular and Node.js, and 525 merged merge requests on a US healthcare EHR platform. Licensed Electronics Engineer in the Philippines.';
 
 export const PERSON = {
   name: 'Jumilan L. Dela Peña',
@@ -24,7 +24,7 @@ export const PERSON = {
 export const HERO = {
   headline: 'I build the feature and the test that proves it.',
   supporting:
-    'Software Engineer at ClinicMind, a US healthcare EHR company. Playwright and TypeScript, Angular and Node.js, 440 merged MRs since October 2025.',
+    'Software Engineer at ClinicMind, a US healthcare EHR company. Playwright and TypeScript, Angular and Node.js, 525 merged MRs since October 2025.',
 } as const;
 
 export const REPO = {
@@ -34,7 +34,7 @@ export const REPO = {
   actionsUrl: 'https://github.com/jumilandelapena/portfolio/actions',
 } as const;
 
-// public/resume.pdf is the Software Engineer / SDET résumé Jumi supplied on 2026-11-05.
+// public/resume.pdf is Jumi's current two-page Software Engineer résumé, updated 2026-12-01 with the ClinicMind numbers of that date.
 export const RESUME_PATH = '/resume.pdf';
 
 /** Join a site-relative path onto the configured base, never producing `//`. */
