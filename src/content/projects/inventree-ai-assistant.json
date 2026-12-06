@@ -1,0 +1,44 @@
+{
+  "title": "InvenTree AI Assistant (26 AI features as a plugin for InvenTree)",
+  "repo": "jumilandelapena/inventree-ai-assistant",
+  "url": "https://github.com/jumilandelapena/inventree-ai-assistant",
+  "links": [
+    {
+      "label": "Code",
+      "url": "https://github.com/jumilandelapena/inventree-ai-assistant"
+    },
+    {
+      "label": "Try it in five commands",
+      "url": "https://github.com/jumilandelapena/inventree-ai-assistant#try-it-in-five-commands"
+    },
+    {
+      "label": "Security notes",
+      "url": "https://github.com/jumilandelapena/inventree-ai-assistant/blob/main/docs/security.md"
+    }
+  ],
+  "tagline": "AI added to existing software, this time without a fork: one pip-installable plugin gives the open-source InvenTree inventory system 26 Claude features. The assistant only suggests, and a person approves.",
+  "problem": "Inventory data is full of half-described parts, quotes and packing slips typed in by hand, and stock that runs out unnoticed. An assistant that helps with this must not be able to move stock or place an order on its own, must respect each user's rights, and must not follow an instruction hidden in a supplier's PDF.",
+  "built": "A standalone InvenTree plugin: Python and Django on the server, a React, TypeScript and Mantine interface built with Vite, delivered as nine milestones, each one pull request and one release. The features cover parts (descriptions, categories, parameters, duplicates, alternatives), documents (data sheets, label photos, messy BOM files), plain-English questions with charts, advice (what to order, build orders at risk, stock that does not add up), orders (quote to purchase order, customer message to sales order, receiving from a packing slip) and a chat with tools. Every model call is a background job through the official anthropic SDK with JSON-schema output and prompt caching, logged with tokens and cost against a monthly budget. A deterministic mock backend answers when no key is set.",
+  "highlights": [
+    "The AI never writes: every result is a proposal that a person approves, saved through InvenTree's own serializers under that person's name",
+    "The sums are plain Python (usage rates, days of cover, matching rules) and the model only explains them; a question becomes a validated form, never SQL",
+    "A prompt-injection test suite plants twelve kinds of hostile text in records and documents and checks every feature, including with a model that obeys",
+    "Try it in five commands: a Docker stack with InvenTree, its demo data and the plugin, no API key needed"
+  ],
+  "stack": [
+    "Python",
+    "Django",
+    "React",
+    "TypeScript",
+    "Mantine",
+    "Claude API",
+    "anthropic SDK",
+    "Docker",
+    "Playwright",
+    "GitHub Actions"
+  ],
+  "testing": "1,959 tests run with no API key: 1,459 pure-Python unit tests, 451 tests inside InvenTree's own test runner and 49 Playwright browser tests, all on the mock backend. CI runs lint, the unit tests, the front-end build and the InvenTree tests on the stable and the latest image.",
+  "areas": ["ai", "web", "api"],
+  "featured": true,
+  "order": 0
+}
