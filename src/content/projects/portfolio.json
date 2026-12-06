@@ -25,5 +25,5 @@
   "testing": "Playwright with page objects and custom fixtures on five browser projects, axe-core in both themes, keyboard-only navigation, visual baselines from Playwright's Docker image, a data-integrity suite that renders every collection entry, and Lighthouse CI budgets of 95 or better in every category.",
   "areas": ["web", "testing"],
   "featured": true,
-  "order": 8
+  "order": 9
 }

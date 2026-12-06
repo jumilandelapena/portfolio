@@ -29,5 +29,5 @@
   "testing": "34 automated tests across the detector, agent, API and dashboard, plus a Playwright smoke test on the full Docker stack, all green in CI; an eight-scenario eval harness writes its results into the README.",
   "areas": ["ai", "api", "web"],
   "featured": true,
-  "order": 2
+  "order": 3
 }

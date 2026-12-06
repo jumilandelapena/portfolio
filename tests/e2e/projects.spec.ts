@@ -1,14 +1,30 @@
 import { expect, test } from '../fixtures/test';
 
 test.describe('projects', () => {
-  test('PH Payroll and Helpdesk AI lead the featured grid, followed by the AI office and the anomaly sentinel', async ({
+  test('PH Payroll, the InvenTree AI Assistant and Helpdesk AI lead the featured grid, followed by the AI office', async ({
     home,
   }) => {
     const cards = home.projects.locator('[data-filter-items] article');
     await expect(cards.nth(0)).toHaveAttribute('id', 'project-ph-payroll');
-    await expect(cards.nth(1)).toHaveAttribute('id', 'project-helpdesk-ai');
-    await expect(cards.nth(2)).toHaveAttribute('id', 'project-ai-office');
-    await expect(cards.nth(3)).toHaveAttribute('id', 'project-anomaly-sentinel');
+    await expect(cards.nth(1)).toHaveAttribute('id', 'project-inventree-ai-assistant');
+    await expect(cards.nth(2)).toHaveAttribute('id', 'project-helpdesk-ai');
+    await expect(cards.nth(3)).toHaveAttribute('id', 'project-ai-office');
+  });
+
+  test('the InvenTree AI Assistant card links the code, the way to try it and the security notes', async ({ home }) => {
+    const card = home.project('inventree-ai-assistant');
+    await expect(card.getByRole('link', { name: 'Code', exact: true })).toHaveAttribute(
+      'href',
+      'https://github.com/jumilandelapena/inventree-ai-assistant',
+    );
+    await expect(card.getByRole('link', { name: 'Try it in five commands' })).toHaveAttribute(
+      'href',
+      /inventree-ai-assistant#try-it-in-five-commands$/,
+    );
+    await expect(card.getByRole('link', { name: 'Security notes' })).toHaveAttribute('href', /docs\/security\.md$/);
+    await expect(home.projectMeta('inventree-ai-assistant')).toContainText('jumilandelapena/inventree-ai-assistant');
+    await expect(card).toContainText('The assistant only suggests, and a person approves.');
+    await expect(card).toContainText('1,959 tests run with no API key');
   });
 
   test('the Helpdesk AI card links the demo video on YouTube, the code and the pull requests', async ({ home }) => {

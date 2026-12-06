@@ -20,5 +20,5 @@
   "testing": "58 automated tests cover every endpoint and role, run on GitHub Actions on every push.",
   "areas": ["api"],
   "featured": true,
-  "order": 7
+  "order": 8
 }

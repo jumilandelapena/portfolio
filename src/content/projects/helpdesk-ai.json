@@ -29,5 +29,5 @@
   "testing": "117 AI tests across 10 modules run against the mock backend, so no key is needed; the full project suite of 842 tests stays green and ruff is clean. The tests assert behaviour (flags, caching, permissions, validation), not model output.",
   "areas": ["ai", "web", "api"],
   "featured": true,
-  "order": 0
+  "order": 1
 }
