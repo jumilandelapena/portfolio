@@ -11,8 +11,14 @@ test.describe('projects', () => {
     await expect(cards.nth(3)).toHaveAttribute('id', 'project-ai-office');
   });
 
-  test('the InvenTree AI Assistant card links the code, the way to try it and the security notes', async ({ home }) => {
+  test('the InvenTree AI Assistant card links the demo video on YouTube, the code, the way to try it and the security notes', async ({
+    home,
+  }) => {
     const card = home.project('inventree-ai-assistant');
+    await expect(card.getByRole('link', { name: 'Demo video', exact: true })).toHaveAttribute(
+      'href',
+      'https://youtu.be/UzOMGbu8o4U',
+    );
     await expect(card.getByRole('link', { name: 'Code', exact: true })).toHaveAttribute(
       'href',
       'https://github.com/jumilandelapena/inventree-ai-assistant',
