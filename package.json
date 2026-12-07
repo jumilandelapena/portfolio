@@ -42,7 +42,7 @@
     "@emnapi/runtime": "1.11.3",
     "@eslint/js": "10.0.1",
     "@lhci/cli": "0.16.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
     "eslint-plugin-astro": "3.2.2",
